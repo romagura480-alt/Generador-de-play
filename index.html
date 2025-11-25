@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Generador de Player</title>
+</head>
+<body>
+    <h2>Pegar enlace embed</h2>
+
+    <input type="text" id="embedUrl" placeholder="Pega aquí tu enlace embed" style="width: 80%; padding: 10px;">
+    <br><br>
+
+    <button onclick="goPlayer()">Generar Player</button>
+
+    <script>
+    function goPlayer() {
+        let url = document.getElementById("embedUrl").value;
+        // Codifica el enlace para pasarlo por la URL
+        window.location.href = "player.html?video=" + encodeURIComponent(url);
+    }
+    </script>
+</body>
+</html>
